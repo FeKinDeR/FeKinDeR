@@ -314,37 +314,33 @@ Componente reutilizável de rede social criado com transições modernas em CSS 
 
 ## 🛠️ Stack tecnológica
 
-<div align="center">
-  <div style="max-width: 1100px; background: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px 12px; text-align: left;">
-    <h3 style="margin: 0 0 18px; color: #f0f6fc; font-size: 24px;">Tech Stack</h3>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Linguagens</h3>
+      <p>
+        <img src="https://skillicons.dev/icons?i=javascript,html,css,java" alt="JavaScript, HTML, CSS e Java" />
+      </p>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 24px;">
-      <div style="flex: 1 1 45%; min-width: 260px;">
-        <h4 style="margin: 0 0 12px; color: #f0f6fc; font-size: 18px;">Linguagens</h4>
-        <p style="margin: 0 0 18px;">
-          <img src="https://skillicons.dev/icons?i=javascript,html,css,java" alt="JavaScript, HTML, CSS e Java" />
-        </p>
+      <h3>Front-end</h3>
+      <p>
+        <img src="https://skillicons.dev/icons?i=react,vite" alt="React e Vite" />
+      </p>
+    </td>
 
-        <h4 style="margin: 0 0 12px; color: #f0f6fc; font-size: 18px;">Front-end</h4>
-        <p style="margin: 0;">
-          <img src="https://skillicons.dev/icons?i=react,vite" alt="React e Vite" />
-        </p>
-      </div>
+    <td width="50%" valign="top">
+      <h3>Back-end & Dados</h3>
+      <p>
+        <img src="https://skillicons.dev/icons?i=nodejs,express,mysql" alt="Node.js, Express e MySQL" />
+      </p>
 
-      <div style="flex: 1 1 45%; min-width: 260px;">
-        <h4 style="margin: 0 0 12px; color: #f0f6fc; font-size: 18px;">Back-end & Dados</h4>
-        <p style="margin: 0 0 18px;">
-          <img src="https://skillicons.dev/icons?i=nodejs,express,mysql" alt="Node.js, Express e MySQL" />
-        </p>
-
-        <h4 style="margin: 0 0 12px; color: #f0f6fc; font-size: 18px;">Ferramentas</h4>
-        <p style="margin: 0;">
-          <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" alt="Git, GitHub, Visual Studio Code, Vercel e Postman" />
-        </p>
-      </div>
-    </div>
-  </div>
-</div>
+      <h3>Ferramentas</h3>
+      <p>
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" alt="Git, GitHub, Visual Studio Code, Vercel e Postman" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
