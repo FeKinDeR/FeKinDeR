@@ -16,6 +16,8 @@
 
 ### Desenvolvedor Full Stack · Desenvolvedor React
 
+> Perfil atualizado em 2026 — focado em React, pensamento de produto e impacto para o negócio.
+
 <p align="center">
   <img src="https://img.shields.io/badge/Developer-Brand-6EE7FF?style=for-the-badge&logo=react&logoColor=000000" alt="Developer brand" />
   <img src="https://img.shields.io/badge/Aberto%20a%20oportunidades-Disponível%20para%20vagas-22C55E?style=for-the-badge&logo=briefcase&logoColor=white" alt="Aberto a oportunidades" />

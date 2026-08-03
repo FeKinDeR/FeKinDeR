@@ -16,6 +16,8 @@
 
 ### Full Stack Developer · React Developer
 
+> Profile refreshed for 2026 — focused on React, product thinking, and business impact.
+
 <p align="center">
   <img src="https://img.shields.io/badge/Developer-Brand-6EE7FF?style=for-the-badge&logo=react&logoColor=000000" alt="Developer brand" />
   <img src="https://img.shields.io/badge/Open%20to%20Work-Available%20for%20roles-22C55E?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to work" />
