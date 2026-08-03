@@ -314,57 +314,37 @@ Reusable social media component created with modern CSS transitions and interact
 
 ## 🛠️ Tech Stack
 
-<table>
-  <tr>
-    <td colspan="2" bgcolor="#0D1117" border="1" bordercolor="#30363D" cellpadding="18" cellspacing="0">
-      <h3 align="left">Tech Stack</h3>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" bgcolor="#0D1117" border="1" bordercolor="#30363D" cellpadding="16" cellspacing="0">
+<div align="center">
+  <div style="max-width: 1100px; background: #0d1117; border: 1px solid #30363d; border-radius: 10px; padding: 18px 20px 12px; text-align: left;">
+    <h3 style="margin: 0 0 18px; color: #f0f6fc; font-size: 24px;">Tech Stack</h3>
 
-### Languages
+    <div style="display: flex; flex-wrap: wrap; gap: 24px;">
+      <div style="flex: 1 1 45%; min-width: 260px;">
+        <h4 style="margin: 0 0 12px; color: #f0f6fc; font-size: 18px;">Languages</h4>
+        <p style="margin: 0 0 18px;">
+          <img src="https://skillicons.dev/icons?i=javascript,html,css,java" alt="JavaScript, HTML, CSS and Java" />
+        </p>
 
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=javascript,html,css,java"
-    alt="JavaScript, HTML, CSS and Java"
-  />
-</p>
+        <h4 style="margin: 0 0 12px; color: #f0f6fc; font-size: 18px;">Front-end</h4>
+        <p style="margin: 0;">
+          <img src="https://skillicons.dev/icons?i=react,vite" alt="React and Vite" />
+        </p>
+      </div>
 
-### Front-end
+      <div style="flex: 1 1 45%; min-width: 260px;">
+        <h4 style="margin: 0 0 12px; color: #f0f6fc; font-size: 18px;">Back-end & Data</h4>
+        <p style="margin: 0 0 18px;">
+          <img src="https://skillicons.dev/icons?i=nodejs,express,mysql" alt="Node.js, Express and MySQL" />
+        </p>
 
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=react,vite"
-    alt="React and Vite"
-  />
-</p>
-
-    </td>
-    <td width="50%" valign="top" bgcolor="#0D1117" border="1" bordercolor="#30363D" cellpadding="16" cellspacing="0">
-
-### Back-end & Data
-
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=nodejs,express,mysql"
-    alt="Node.js, Express and MySQL"
-  />
-</p>
-
-### Tools
-
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman"
-    alt="Git, GitHub, Visual Studio Code, Vercel and Postman"
-  />
-</p>
-
-    </td>
-  </tr>
-</table>
+        <h4 style="margin: 0 0 12px; color: #f0f6fc; font-size: 18px;">Tools</h4>
+        <p style="margin: 0;">
+          <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" alt="Git, GitHub, Visual Studio Code, Vercel and Postman" />
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
 
 ---
 
