@@ -314,33 +314,13 @@ Reusable social media component created with modern CSS transitions and interact
 
 ## 🛠️ Tech Stack
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Languages</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=javascript,html,css,java" alt="JavaScript, HTML, CSS and Java" />
-      </p>
+| Languages | Front-end |
+| --- | --- |
+| <img src="https://skillicons.dev/icons?i=javascript,html,css,java" alt="JavaScript, HTML, CSS and Java" /> | <img src="https://skillicons.dev/icons?i=react,vite" alt="React and Vite" /> |
 
-      <h3>Front-end</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=react,vite" alt="React and Vite" />
-      </p>
-    </td>
-
-    <td width="50%" valign="top">
-      <h3>Back-end & Data</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=nodejs,express,mysql" alt="Node.js, Express and MySQL" />
-      </p>
-
-      <h3>Tools</h3>
-      <p>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" alt="Git, GitHub, Visual Studio Code, Vercel and Postman" />
-      </p>
-    </td>
-  </tr>
-</table>
+| Back-end & Data | Tools |
+| --- | --- |
+| <img src="https://skillicons.dev/icons?i=nodejs,express,mysql" alt="Node.js, Express and MySQL" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" alt="Git, GitHub, Visual Studio Code, Vercel and Postman" /> |
 
 ---
 
