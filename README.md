@@ -316,7 +316,12 @@ Reusable social media component created with modern CSS transitions and interact
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" bgcolor="#0D1117" border="1" bordercolor="#30363D" cellpadding="18" cellspacing="0">
+      <h3 align="left">Tech Stack</h3>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" bgcolor="#0D1117" border="1" bordercolor="#30363D" cellpadding="16" cellspacing="0">
 
 ### Languages
 
@@ -337,7 +342,7 @@ Reusable social media component created with modern CSS transitions and interact
 </p>
 
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" bgcolor="#0D1117" border="1" bordercolor="#30363D" cellpadding="16" cellspacing="0">
 
 ### Back-end & Data
 
