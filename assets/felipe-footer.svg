@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="fk-footer-title">
+  <title id="fk-footer-title">Felipe Staropoli de Paiva — Code. Product. Experience.</title>
+  <defs><linearGradient id="fk-footer-line" gradientUnits="userSpaceOnUse" x1="60" x2="1140"><stop stop-color="#0C3928" stop-opacity="0"/><stop offset=".5" stop-color="#39FF88"/><stop offset="1" stop-color="#0C3928" stop-opacity="0"/></linearGradient></defs>
+  <style>@media (prefers-reduced-motion:reduce){.fk-footer-motion{display:none}}</style>
+  <rect width="1200" height="120" rx="12" fill="#050B0A"/>
+  <path d="M60 30H1140" fill="none" stroke="url(#fk-footer-line)"/>
+  <circle class="fk-footer-motion" cx="60" cy="30" r="2" fill="#8AF5FF"><animate attributeName="cx" values="60;1140;60" dur="24s" repeatCount="indefinite"/></circle>
+  <text x="600" y="77" text-anchor="middle" fill="#8AF5FF" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="4">CODE. PRODUCT. EXPERIENCE.</text>
+</svg>
