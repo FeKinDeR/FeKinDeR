@@ -28,13 +28,13 @@ Uma apresentação responsiva dos meus projetos e da minha trajetória profissio
 
 [Visitar o site ↗](https://portfolio-react-livid-ten.vercel.app/) · [Código-fonte](https://github.com/FeKinDeR/portfolio-react)
 
-[![AgroSense — capa conceitual do projeto](./assets/agrosense-cover.svg)](https://github.com/FeKinDeR/fase5-Felipe)
+[![AgroSense — capa conceitual do projeto](./assets/agrosense-cover.svg)](https://github.com/FeKinDeR/Agrosense-Fase6)
 
 ### 02 / AgroSense
 
 Projeto acadêmico da FIAP que explora tecnologia e sustentabilidade na agricultura. Navegação entre páginas e componentes reutilizáveis com **React, React Router, JavaScript, Vite e CSS**.
 
-[Visitar o site ↗](https://agrosense-fase6-main.vercel.app/) · [Código-fonte](https://github.com/FeKinDeR/fase5-Felipe)
+[Visitar o site ↗](https://agrosense-fase6-main.vercel.app/) · [Código-fonte](https://github.com/FeKinDeR/Agrosense-Fase6)
 
 ### 03 / Experimentos de interface
 
