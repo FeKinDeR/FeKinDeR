@@ -28,13 +28,13 @@ A responsive home for my projects and professional journey, built with **React, 
 
 [Explore the site ↗](https://portfolio-react-livid-ten.vercel.app/) · [Source code](https://github.com/FeKinDeR/portfolio-react)
 
-[![AgroSense — conceptual project cover](./assets/agrosense-cover.svg)](https://github.com/FeKinDeR/fase5-Felipe)
+[![AgroSense — conceptual project cover](./assets/agrosense-cover.svg)](https://github.com/FeKinDeR/Agrosense-Fase6)
 
 ### 02 / AgroSense
 
 An academic project at FIAP exploring technology and sustainability in agriculture. Multi-page navigation and reusable components with **React, React Router, JavaScript, Vite and CSS**.
 
-[Explore the site ↗](https://agrosense-fase6-main.vercel.app/) · [Source code](https://github.com/FeKinDeR/fase5-Felipe)
+[Explore the site ↗](https://agrosense-fase6-main.vercel.app/) · [Source code](https://github.com/FeKinDeR/Agrosense-Fase6)
 
 ### 03 / Interface experiments
 
